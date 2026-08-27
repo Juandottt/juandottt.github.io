@@ -575,6 +575,8 @@ ul { list-style: none; }
 .chip-git     { background: rgba(239, 68, 68, 0.1);   border-color: rgba(239, 68, 68, 0.25);  color: #FCA5A5; }
 .chip-arch    { background: rgba(16, 185, 129, 0.1);  border-color: rgba(16, 185, 129, 0.25); color: #6EE7B7; }
 .chip-test    { background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.2);  color: #FDE68A; }
+.chip-angular { background: rgba(221, 0, 49, 0.1);   border-color: rgba(221, 0, 49, 0.25);  color: #FB7185; }
+.chip-blazor  { background: rgba(81, 43, 212, 0.12); border-color: rgba(81, 43, 212, 0.3);   color: #A78BFA; }
 
 /* ── PROJECTS ─────────────────────────────────── */
 .projects { background: var(--bg-0); }
