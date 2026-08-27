@@ -577,6 +577,8 @@ ul { list-style: none; }
 .chip-test    { background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.2);  color: #FDE68A; }
 .chip-angular { background: rgba(221, 0, 49, 0.1);   border-color: rgba(221, 0, 49, 0.25);  color: #FB7185; }
 .chip-blazor  { background: rgba(81, 43, 212, 0.12); border-color: rgba(81, 43, 212, 0.3);   color: #A78BFA; }
+.chip-vite    { background: rgba(100, 108, 255, 0.12); border-color: rgba(100, 108, 255, 0.3); color: #A5B4FC; }
+.chip-vercel  { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); color: #E5E7EB; }
 
 /* ── PROJECTS ─────────────────────────────────── */
 .projects { background: var(--bg-0); }
