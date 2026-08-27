@@ -658,6 +658,22 @@ ul { list-style: none; }
   justify-content: space-between;
 }
 
+.ort-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #FCA5A5;
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.2);
+  padding: 2px 8px;
+  border-radius: 100px;
+  margin: -4px 0 8px;
+}
+
 .card-icon { font-size: 1.5rem; line-height: 1; }
 
 .card-completion {
