@@ -1,91 +1,32 @@
 # juandottt.github.io
 
-Portfolio personal de Juan Constantin — Junior Full-Stack Developer.
+Portfolio de Juan Constantin: https://juandottt.github.io
 
-**URL live:** https://juandottt.github.io
-
-Stack: HTML5 + CSS3 + JavaScript vanilla (sin dependencias, sin frameworks).
-
----
-
-## Deploy (automático)
-
-1. Pushear a `main` en el repo `Juandottt/juandottt.github.io`
-2. GitHub Pages publica automáticamente en ~30 segundos
-3. Acceder a https://juandottt.github.io
-
-```bash
-git add .
-git commit -m "update portfolio"
-git push origin main
-```
-
----
+HTML, CSS y JavaScript, sin librerías ni compilación. Lo único externo es la tipografía Archivo, de Google Fonts.
 
 ## Estructura
 
-```
-juandottt.github.io/
-├── index.html    ← Toda la estructura HTML (semántica, SEO-friendly)
-├── style.css     ← Estilos + dark/light mode + responsive + animaciones
-├── script.js     ← Typing effect, scroll animations, theme toggle
-└── README.md
-```
+| Archivo | Qué hace |
+|---|---|
+| `index.html` | Todo el contenido, incluidos los datos de ejemplo de la demo |
+| `estilos.css` | Estilos, de celular a escritorio |
+| `js/navegacion.js` | Muestra el índice o un proyecto según el hash y anima el cambio |
+| `js/balanceo.js` | Algoritmo de balanceo de FulboUY, sin DOM |
+| `js/demo.js` | Interfaz de la demo |
+| `img/` | Capturas en WebP y la imagen para compartir |
 
----
+Sin JavaScript se ve todo el contenido en una sola página.
 
-## Personalización
+## Verlo en local
 
-### Cambiar información personal
+Los módulos de JavaScript necesitan un servidor:
 
-Editar en `index.html`:
-- Nombre, descripción, subtítulo: buscar la sección `#hero`
-- Email: buscar `juanconstantinb@gmail.com`
-- GitHub: buscar `Juandottt`
-- LinkedIn: buscar `juan-constantin` (en el href de LinkedIn)
-
-### Agregar un proyecto
-
-Copiar un bloque `<article class="project-card ...">` en la sección `#projects`
-y editar:
-- `card-title`, `card-desc`
-- `card-chips`: tecnologías usadas
-- `card-links`: enlace al sitio o repo (`card-note` si es privado)
-- `card-badge-featured`: tipo o estado del proyecto
-
-### Cambiar colores
-
-En `style.css`, editar las variables en `:root`:
-```css
---blue:  #3B82F6;   /* Color principal */
---green: #10B981;   /* Features completadas */
---amber: #F59E0B;   /* En progreso */
+```bash
+python -m http.server 8000
 ```
 
-### Cambiar el typing effect
+## Publicar
 
-En `script.js`, editar el array `phrases`:
-```js
-const phrases = [
-  '.NET 8 + React developer',
-  'Clean Architecture advocate',
-  // ... agregar más
-];
-```
+GitHub Pages publica lo que llega a `main`.
 
----
-
-## Features del sitio
-
-- Dark mode / Light mode (toggle + localStorage + prefers-color-scheme)
-- Typing effect en el hero (rotación de frases)
-- Animaciones de entrada al hacer scroll (Intersection Observer)
-- Navbar se vuelve opaca al hacer scroll
-- Fully responsive (mobile, tablet, desktop)
-- Sin dependencias externas (0 npm packages)
-
----
-
-## Licencia
-
-MIT — libre para usar y adaptar.
+La versión anterior quedó en el tag `v1`.
