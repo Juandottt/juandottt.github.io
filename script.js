@@ -64,7 +64,7 @@
     '.NET 8 + React developer',
     'Clean Architecture advocate',
     'Student at ORT Uruguay',
-    'Looking for part-time roles',
+    'Looking for junior roles',
   ];
 
   let phraseIdx  = 0;
@@ -136,37 +136,6 @@
       .forEach(el => el.classList.add('visible'));
   }
 
-  /* ── COUNT-UP ANIMATION ───────────────────────── */
-  const counters = document.querySelectorAll('.stat-num[data-target]');
-
-  const countObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el     = entry.target;
-        const target = parseInt(el.dataset.target, 10);
-        const start  = performance.now();
-        const dur    = 1200;
-
-        function step(now) {
-          const elapsed  = Math.min(now - start, dur);
-          const progress = elapsed / dur;
-          // Ease out cubic
-          const eased = 1 - Math.pow(1 - progress, 3);
-          el.textContent = String(Math.round(target * eased));
-          if (elapsed < dur) requestAnimationFrame(step);
-          else el.textContent = target;
-        }
-
-        requestAnimationFrame(step);
-        countObserver.unobserve(el);
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  counters.forEach(el => countObserver.observe(el));
-
   /* ── SMOOTH ACTIVE NAV LINK ───────────────────── */
   const sections  = document.querySelectorAll('section[id]');
   const navAnchors = document.querySelectorAll('.nav-link');
@@ -186,25 +155,5 @@
   }
 
   window.addEventListener('scroll', setActiveLink, { passive: true });
-
-  /* ── PROGRESS BAR ANIMATION ───────────────────── */
-  // Reset progress bars to 0 then animate when card becomes visible
-  document.querySelectorAll('.progress-bar').forEach(bar => {
-    const target = bar.style.getPropertyValue('--pct');
-    bar.style.setProperty('--pct', '0%');
-
-    const cardObserver = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          // Trigger after a short delay for visual effect
-          setTimeout(() => bar.style.setProperty('--pct', target), 200);
-          cardObserver.disconnect();
-        }
-      },
-      { threshold: 0.4 }
-    );
-
-    cardObserver.observe(bar.closest('.project-card'));
-  });
 
 })();

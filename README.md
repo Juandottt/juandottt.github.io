@@ -1,8 +1,8 @@
-# juanconstantin.github.io
+# juandottt.github.io
 
 Portfolio personal de Juan Constantin — Junior Full-Stack Developer.
 
-**URL live:** https://juanconstantin.github.io
+**URL live:** https://juandottt.github.io
 
 Stack: HTML5 + CSS3 + JavaScript vanilla (sin dependencias, sin frameworks).
 
@@ -10,9 +10,9 @@ Stack: HTML5 + CSS3 + JavaScript vanilla (sin dependencias, sin frameworks).
 
 ## Deploy (automático)
 
-1. Pushear a `main` en el repo `Juandottt/juanconstantin.github.io`
+1. Pushear a `main` en el repo `Juandottt/juandottt.github.io`
 2. GitHub Pages publica automáticamente en ~30 segundos
-3. Acceder a https://juanconstantin.github.io
+3. Acceder a https://juandottt.github.io
 
 ```bash
 git add .
@@ -25,7 +25,7 @@ git push origin main
 ## Estructura
 
 ```
-juanconstantin.github.io/
+juandottt.github.io/
 ├── index.html    ← Toda la estructura HTML (semántica, SEO-friendly)
 ├── style.css     ← Estilos + dark/light mode + responsive + animaciones
 ├── script.js     ← Typing effect, scroll animations, theme toggle
@@ -42,17 +42,16 @@ Editar en `index.html`:
 - Nombre, descripción, subtítulo: buscar la sección `#hero`
 - Email: buscar `juanconstantinb@gmail.com`
 - GitHub: buscar `Juandottt`
-- LinkedIn: buscar `juanconstantin` (en el href de LinkedIn)
+- LinkedIn: buscar `juan-constantin` (en el href de LinkedIn)
 
 ### Agregar un proyecto
 
 Copiar un bloque `<article class="project-card ...">` en la sección `#projects`
 y editar:
-- `card-completion`: porcentaje (ej: `55%`)
 - `card-title`, `card-desc`
 - `card-chips`: tecnologías usadas
-- `card-features`: features con clase `feat-done`, `feat-wip` o `feat-pending`
-- `card-links`: URLs de GitHub
+- `card-links`: enlace al sitio o repo (`card-note` si es privado)
+- `card-badge-featured`: tipo o estado del proyecto
 
 ### Cambiar colores
 
@@ -81,12 +80,9 @@ const phrases = [
 - Dark mode / Light mode (toggle + localStorage + prefers-color-scheme)
 - Typing effect en el hero (rotación de frases)
 - Animaciones de entrada al hacer scroll (Intersection Observer)
-- Progress bars animadas en las project cards
-- Count-up animation en las estadísticas del hero
 - Navbar se vuelve opaca al hacer scroll
 - Fully responsive (mobile, tablet, desktop)
 - Sin dependencias externas (0 npm packages)
-- Lighthouse score ~95+
 
 ---
 
